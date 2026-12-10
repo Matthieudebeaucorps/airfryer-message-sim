@@ -13,9 +13,9 @@ The four options the CEO is choosing between:
 
 ## How we tested them
 
-We built 100 personas from real Census households, weighted to reflect air fryer users. Each persona reads a neutral scenario (some units caught fire, and you own one), then sees six statements unlabelled as A–F, and ranks them. The main model is gpt-oss-120b, run on Groq.
+I built 100 personas from real Census households, weighted to reflect air fryer users. Each persona reads a neutral scenario (some units caught fire, and you own one), then sees six statements unlabelled as A–F, and ranks them. The main model is gpt-oss-120b, run on Groq.
 
-Two of the six statements are controls we wrote ourselves:
+Two of the six statements are controls I wrote to check accuracy:
 
 - **Blame:** "Our investigation so far shows that most incidents involved customers not following the instructions in the user manual." This tests whether the simulation can spot a bad message. Anyone should reject a CEO blaming the customers, so a working simulation should rank it last.
 - **Empty:** "We take the safety of our customers very seriously." This tests whether the simulation separates real content from a platitude, so it should rank low.
@@ -35,9 +35,7 @@ Both came out as expected. The blame control is ranked last in all 111 main-run 
 | Control: empty | 0% | 4.94 |
 | Control: blame | 0% | 6.00 |
 
-Immediate action is the only statement that says something is being done today, so it was always likely to win. Independent review is second by mean rank on both the main model and Qwen, so we pair the two.
-
-This shows which message is relatively stronger, not how many real parents would agree.
+Immediate action is the only statement that says something is being done today, so it was always likely to win. Independent review is second by mean rank on both the main model and Qwen, so I tried to pair the two as a different approach to just one statement (although Immediate action alone is a clear winner). 
 
 ## Other models
 
@@ -49,12 +47,12 @@ We reran the study with two other models, as a cross-check on whether the result
 | Qwen 3.8 27B | 100 | 100 | 93% |
 | Gemini 3.5 Flash | 8 | 14 | 14 of 14 answers |
 
-- **Qwen** is from a different model family, and it covered all 100 personas. It agrees on the winner and on the order of the six statements (Spearman rank correlation 0.94). With only six statements, that correlation is indicative, not a test.
-- **Gemini** was the planned main model. Its free quota ran out after 8 personas, and the switch to gpt-oss-120b was recorded in the pre-registration before any analysis. We kept its 14 answers as a small third check. Every one of them ranks Immediate action first.
+- **Qwen** is from a different model family, and it covered all 100 personas. It agrees on the winner and on the order of the six statements (Spearman rank correlation 0.94). With only six statements, that correlation is indicative only. 
+- **Gemini** was the planned main model. Its free quota ran out after 8 personas, and the switch to gpt-oss-120b was recorded in the pre-registration before any analysis. We kept its 14 answers as a small third check. Every one of them ranks Immediate action first as well but we should disregard this check in a real world analysis as it is not 'accurate'. 
 
-Why not 100 Gemini runs? Its free quota ran out. A cross-check asks whether a different model sees the same pattern, and Qwen already answers that with all 100 personas. Gemini adds a third family agreeing, but 14 answers are too few to estimate anything precisely.
+Reasoning (extra): I used the free API tiers from Google AI and its free quota ran out. I wanted a cross-check to ask whether a different model saw the same pattern, and Qwen already answered that with all 100 personas. Gemini adds a third family agreeing, but 14 answers are too few to estimate anything precisely, kept them in to show the steps of the work however. 
 
-So the other models confirm the direction, not the size of the lead, and they wouldn't catch a bias all three share, such as echoing crisis-PR conventions from their training data.
+So the other model(s) confirm the direction, not the size of the lead, and they wouldn't catch a bias all three share, such as echoing crisis-PR conventions from their training data.
 
 ## How we checked
 
@@ -63,7 +61,7 @@ So the other models confirm the direction, not the size of the lead, and they wo
 - **Bootstrap CI.** Resampling the 100 personas 5,000 times, the winner's lead over the runner-up has a 95% CI of 66–88 points, which excludes zero.
 - **Position by slot.** The statement shown first is rarely picked: slot A gives 4% of first picks, against about 17% if there were no effect. Immediate action wins 4 of 19 answers when shown in slot A, against 94–100% in every other slot. Rotation balances this across statements, but it is a real effect (see Limitations).
 - **No-persona baseline.** The same prompt with a generic adult instead of a persona picks Immediate action 91% of the time.
-- **Other models.** Qwen and Gemini agree on the winner (above).
+- **Other models.** Qwen and Gemini agree on the winner, although Gemini's results should be considered with a grain of salt (above).
 - **Repeats.** The same 20 personas answered the same prompt three times. Immediate action was ranked first in 17, 17 and 15 of the 20 answers. 7 of 20 personas changed their top pick at least once, never to a control.
 - **Sample vs population.** The 100 personas match the weighted population on region, age, youngest child's age, poverty band and degree, with a largest gap of 3.5 points (`data/qa_marginals.csv`).
 
@@ -73,7 +71,6 @@ So the other models confirm the direction, not the size of the lead, and they wo
 - **Strong position effect.** Most personas saw only one order, and the planned test of all six orders didn't finish because of the free daily cap.
 - **The CIs cover variation between personas, not the model's own randomness.** Each persona has one answer. Within one persona, scores move almost as much between repeats (spread 0.27) as personas differ from each other (0.38).
 - **The comparison isn't like for like.** Immediate action is the only statement with a concrete action, which is why we recommend it paired with Independent review.
-- **These are model responses, not people.** Language-model personas tend to flatten group differences.
 
 ## With more time
 
