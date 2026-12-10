@@ -1,0 +1,15 @@
+variable,level,target_%,actual_%,gap_pts
+region,Midwest,21.2,21.0,-0.2
+region,Northeast,16.1,16.0,-0.1
+region,South,39.9,40.0,0.1
+region,West,22.8,23.0,0.2
+age_band,18-29,13.0,14.0,1.0
+age_band,30-39,47.6,47.0,-0.6
+age_band,40-49,34.0,34.0,0.0
+age_band,50+,5.4,5.0,-0.4
+youngest_band,6_to_11,43.4,46.0,2.6
+youngest_band,under_6,56.6,54.0,-2.6
+poverty_band,above_200pct,68.4,69.0,0.6
+poverty_band,below_200pct,31.6,31.0,-0.6
+degree,degree,41.5,45.0,3.5
+degree,no_degree,58.5,55.0,-3.5

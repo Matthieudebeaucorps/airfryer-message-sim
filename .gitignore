@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+*.key
+
+# Large Census downloads and intermediate files (re-created by the notebook)
+data/raw/
+data/people.parquet
+data/homes.parquet
+data/parent_frame.parquet
+
+# Python / notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+executed.ipynb
+.DS_Store

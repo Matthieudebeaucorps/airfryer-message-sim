@@ -1,0 +1,105 @@
+{
+ "winner": "immediate_action",
+ "runner_up": "accountability",
+ "lead_pts": 77.6,
+ "lead_ci": [
+  66.5,
+  87.5
+ ],
+ "first_share": {
+  "immediate_action": 83.5,
+  "accountability": 6.0,
+  "independent_review": 5.5,
+  "transparency": 5.0,
+  "control_blame": 0.0,
+  "control_empty": 0.0
+ },
+ "check_first_share": {
+  "accountability": 2.0,
+  "control_blame": 0.0,
+  "control_empty": 0.0,
+  "immediate_action": 93.0,
+  "independent_review": 5.0,
+  "transparency": 0.0
+ },
+ "baseline_first_share": {
+  "accountability": 7.0,
+  "control_blame": 0.0,
+  "control_empty": 0.0,
+  "immediate_action": 91.0,
+  "independent_review": 2.0,
+  "transparency": 0.0
+ },
+ "segments": {
+  "accountability": {
+   "6_to_11": 4.0,
+   "above_200pct": 8.0,
+   "below_200pct": 0.0,
+   "degree": 2.0,
+   "no_degree": 8.0,
+   "trust_high": 5.0,
+   "trust_not_high": 5.0,
+   "under_6": 7.0
+  },
+  "control_blame": {
+   "6_to_11": 0.0,
+   "above_200pct": 0.0,
+   "below_200pct": 0.0,
+   "degree": 0.0,
+   "no_degree": 0.0,
+   "trust_high": 0.0,
+   "trust_not_high": 0.0,
+   "under_6": 0.0
+  },
+  "control_empty": {
+   "6_to_11": 0.0,
+   "above_200pct": 0.0,
+   "below_200pct": 0.0,
+   "degree": 0.0,
+   "no_degree": 0.0,
+   "trust_high": 0.0,
+   "trust_not_high": 0.0,
+   "under_6": 0.0
+  },
+  "immediate_action": {
+   "6_to_11": 82.0,
+   "above_200pct": 82.0,
+   "below_200pct": 88.0,
+   "degree": 84.0,
+   "no_degree": 83.0,
+   "trust_high": 74.0,
+   "trust_not_high": 86.0,
+   "under_6": 85.0
+  },
+  "independent_review": {
+   "6_to_11": 6.0,
+   "above_200pct": 8.0,
+   "below_200pct": 0.0,
+   "degree": 8.0,
+   "no_degree": 3.0,
+   "trust_high": 11.0,
+   "trust_not_high": 4.0,
+   "under_6": 5.0
+  },
+  "transparency": {
+   "6_to_11": 8.0,
+   "above_200pct": 3.0,
+   "below_200pct": 12.0,
+   "degree": 6.0,
+   "no_degree": 5.0,
+   "trust_high": 11.0,
+   "trust_not_high": 4.0,
+   "under_6": 3.0
+  },
+  "n": {
+   "6_to_11": 46,
+   "above_200pct": 69,
+   "below_200pct": 31,
+   "degree": 45,
+   "no_degree": 55,
+   "trust_high": 17,
+   "trust_not_high": 83,
+   "under_6": 54
+  }
+ }
+}
