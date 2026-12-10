@@ -1,6 +1,6 @@
 # Air fryer crisis: which CEO statement works best?
 
-A persona simulation for the Artificial Societies tech task. A US appliance maker's new air fryer has overheated and caught fire in some homes. The CEO has four candidate statements: Accountability, Transparency, Independent scrutiny (called Independent review in the code) and Immediate action. Which one resonates most with a key stakeholder group?
+A persona simulation tech task. A US appliance maker's new air fryer has overheated and caught fire in some homes. The CEO has four candidate statements: Accountability, Transparency, Independent scrutiny (called Independent review in the code) and Immediate action. Which one resonates most with a key stakeholder group?
 
 Everything is in one notebook, `airfryer_message_sim.ipynb`. Every model answer is saved in `results/`, so the whole analysis replays without API keys. This README gives the result, then explains each decision we made and what it costs, so the method can be judged on its own terms.
 
