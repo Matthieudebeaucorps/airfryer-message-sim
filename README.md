@@ -81,7 +81,8 @@ So the other model(s) confirm the direction, not the size of the lead, and they 
 These could be explored:
 
 - Finish the six-order test to measure the position effect directly, and repeat each persona a few times to put model randomness into the intervals.
-- Test Immediate action alone against Immediate action plus Independent review on a small real panel of parents.
+- Test with stronger LLM models and a wider selection of them.
+- Test whether "any action" wins by default. Immediate action is the only statement that names a concrete step, so it may win simply for that. Next, add decoy statements that name a concrete but poor action (for example, "We're sending affected customers a discount code today" or "We're updating the user manual this week"). If the decoys also rank high, the model favours any action; if they rank low, it is judging what the action actually does.
 
 ## How to run
 
